@@ -1,9 +1,10 @@
 import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import heroImg from './assets/hero.png'
+import History from './components/History'
+import Login from './components/Login'
 import './App.css'
 import Register from './components/Register'
+import Favorites from './components/Favorites'
+import Books from './components/Books'
 
 function App() {
 
@@ -11,6 +12,11 @@ function App() {
     <>
 
     <Register />
+    <Favorites />
+    <History />
+    <Books />
+    <Login />
+    
 
     </>
   )
